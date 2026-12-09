@@ -15,3 +15,5 @@ To support the various levels of data access across institutions, O3_Input allow
   <img src="images/user-guide/open-existing-dataset.png" alt="Open Existing Data Set" height="400">
 </p>
 Note: The contents of the O3_JSON file and any queries you allow it to run are fully visible to the O3_Input application.
+
+O3_Input has no upload or online features. The only connection it makes is to the database you set up for [OIS input](User_Guide_OIS_Input.md).
