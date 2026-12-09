@@ -3,8 +3,8 @@
 Thanks for contributing! By participating in this project, you agree to follow these guidelines.
 
 ## License (inbound = outbound)
-This project is licensed under the GNU General Public License v3.0 (GPL-3.0).  
-Unless you explicitly state otherwise, any contribution you intentionally submit for inclusion in the work will be licensed under GPL-3.0.
+This project is licensed under the Apache License 2.0 (Apache 2.0).  
+Unless you explicitly state otherwise, any contribution you intentionally submit for inclusion in the work will be licensed under Apache 2.0.
 
 ## Certificate of Origin (DCO)
 We use the Developer Certificate of Origin (DCO) to keep contributions lightweight and legally clear.
